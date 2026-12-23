@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi portfolio</title>
+  <meta name="description" content="Una selección de proyectos web y experimentos digitales.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mi portfolio">
+  <meta property="og:description" content="Una selección de proyectos web y experimentos digitales.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mi portfolio">
+  <meta name="twitter:description" content="Una selección de proyectos web y experimentos digitales.">
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      background: #101412;
+      color: #f1f6f2;
+      --accent: #b9ef87;
+      --muted: #b6c3b9;
+      --border: #343f38;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at top left, #23352a, transparent 38rem);
+    }
+
+    main {
+      width: min(100% - 2rem, 54rem);
+      margin-inline: auto;
+      padding-block: clamp(2rem, 7vw, 5rem);
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: var(--accent);
+      font: 500 0.8rem ui-monospace, monospace;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0.45rem 0 0.75rem;
+      font-size: clamp(2.5rem, 8vw, 5rem);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+
+    p { color: var(--muted); }
+
+    article {
+      margin-top: 2rem;
+      padding: clamp(0.75rem, 3vw, 1.5rem);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      background: #191f1b;
+    }
+
+    h2 {
+      margin: 0.5rem 0 1rem;
+      font-size: clamp(1.35rem, 4vw, 1.85rem);
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      min-height: 200px;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 0.75rem;
+      background: #000;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 0.65rem;
+      background: var(--accent);
+      color: #142012;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Proyectos web</p>
+      <h1>Mi portfolio</h1>
+      <p>Una selección de proyectos web y experimentos digitales.</p>
+    </header>
+    <article aria-labelledby="featured-project">
+      <p class="eyebrow">01 / Proyecto destacado</p>
+      <h2 id="featured-project">Nunca te voy a abandonar</h2>
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&amp;mute=1&amp;playsinline=1"
+        title="Rick Astley — Never Gonna Give You Up"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">Ver en YouTube</a>
+    </article>
+  </main>
+</body>
+</html>

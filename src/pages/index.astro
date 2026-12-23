@@ -50,6 +50,13 @@
       letter-spacing: -0.06em;
     }
 
+    .title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.25rem clamp(1.5rem, 4vw, 3rem);
+    }
+
     p { color: var(--muted); }
 
     article {
@@ -88,13 +95,17 @@
 
     a:hover { text-decoration: underline; }
     a:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+    .title-row a { margin-top: 0; }
   </style>
 </head>
 <body>
   <main>
     <header>
       <p class="eyebrow">Proyectos web</p>
-      <h1>Mi portfolio</h1>
+      <div class="title-row">
+        <h1>Mi portfolio</h1>
+        <a href="/proyecto-real/">ya proyecto real</a>
+      </div>
       <p>Una selección de proyectos web y experimentos digitales.</p>
     </header>
     <article aria-labelledby="featured-project">
